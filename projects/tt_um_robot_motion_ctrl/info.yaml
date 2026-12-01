@@ -1,0 +1,45 @@
+project:
+  title:        "Robotics Hardware PWM & Quadrature Encoder Coprocessor"
+  author:       "Adonay Reynoso and Fernando Deyra "
+  discord:      ""
+  description:  "ASIC motion coprocessor with 8-bit PWM H-bridge driver and quadrature encoder decoder"
+  language:     "Verilog"
+  clock_hz:     10000000
+
+  tiles:        "1x1"
+  top_module:   "tt_um_robot_motion_ctrl"
+
+  source_files:
+    - "project.v"
+
+pinout:
+  # Inputs
+  ui[0]: "SPEED_BIT0"
+  ui[1]: "SPEED_BIT1"
+  ui[2]: "SPEED_BIT2"
+  ui[3]: "SPEED_BIT3"
+  ui[4]: "ENCODER_CH_A"
+  ui[5]: "ENCODER_CH_B"
+  ui[6]: "DIR_CMD"
+  ui[7]: "LOAD_STROBE"
+
+  # Outputs
+  uo[0]: "PWM_OUT"
+  uo[1]: "HBRIDGE_IN1"
+  uo[2]: "HBRIDGE_IN2"
+  uo[3]: "ENC_ACTUAL_DIR"
+  uo[4]: "MAX_SPEED_FLAG"
+  uo[5]: "UNUSED_0"
+  uo[6]: "UNUSED_1"
+  uo[7]: "UNUSED_2"
+
+  # Bidirectional pins
+  uio[0]: "ENC_POS_0"
+  uio[1]: "ENC_POS_1"
+  uio[2]: "ENC_POS_2"
+  uio[3]: "ENC_POS_3"
+  uio[4]: "ENC_POS_4"
+  uio[5]: "ENC_POS_5"
+  uio[6]: "ENC_POS_6"
+  uio[7]: "ENC_POS_7"
+yaml_version: 6
