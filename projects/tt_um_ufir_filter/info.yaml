@@ -1,0 +1,56 @@
+# Tiny Tapeout project information
+project:
+  title:        "UFIR Filter for Clock TIE Models"      # Project title
+  author:       "Hugo Ruiz Hernández, Carlos Mauricio Lastre Dominguez, TECNM-ITO TEAM"                              # Your name
+  discord:      ""                                       # Your discord username (optional)
+  description:  "Filtro FIR insesgado (UFIR, N=16) para modelos TIE de relojes"  # One line description
+  language:     "Verilog"                                # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     10000000                                 # Clock frequency in Hz (10 MHz)
+
+  # How many tiles your design occupies? Valid values: 1x1, 1x2, 2x2, 3x2, 4x2 or 8x2
+  # Version compacta (N=16, MAC bit-serial): objetivo 1x1.
+  tiles: "1x1"
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_ufir_filter"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "project.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or rename pins!
+pinout:
+  # Inputs
+  ui[0]: "TIE_IN0"
+  ui[1]: "TIE_IN1"
+  ui[2]: "TIE_IN2"
+  ui[3]: "TIE_IN3"
+  ui[4]: "TIE_IN4"
+  ui[5]: "TIE_IN5"
+  ui[6]: "TIE_IN6"
+  ui[7]: "TIE_IN7"
+
+  # Outputs
+  uo[0]: "OUT4"
+  uo[1]: "OUT5"
+  uo[2]: "OUT6"
+  uo[3]: "OUT7"
+  uo[4]: "OUT8"
+  uo[5]: "OUT9"
+  uo[6]: "OUT10"
+  uo[7]: "OUT11"
+
+  # Bidirectional pins
+  uio[0]: "TIE_IN8"
+  uio[1]: "TIE_IN9"
+  uio[2]: "TIE_IN10"
+  uio[3]: "SAMPLE_VALID"
+  uio[4]: "OUT2"
+  uio[5]: "OUT3"
+  uio[6]: "OUT_VALID"
+  uio[7]: "BUSY"
+
+# Do not change!
+yaml_version: 6
