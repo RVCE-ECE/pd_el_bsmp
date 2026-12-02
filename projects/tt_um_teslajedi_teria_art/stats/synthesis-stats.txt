@@ -1,0 +1,46 @@
+131. Printing statistics.
+
+=== tt_um_teslajedi_teria_art ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      190        - wires
+      225        - wire bits
+       37        - public wires
+       72        - public wire bits
+        8        - ports
+       43        - port bits
+      207 4.58E+03 cells
+        5   87.808   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        3   72.442   gf180mcu_fd_sc_mcu7t5v0__and4_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       26  456.602   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        1   24.147   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        1   19.757   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        5   65.856   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       21  184.397   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       27 1.72E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+        2   65.856   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       18  197.568   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+        8  122.931   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        6  118.541   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+       18  237.082   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       14  245.862   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        1   21.952   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       11  193.178   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        2   48.294   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        5   87.808   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        1   26.342   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        8   70.246   gf180mcu_fd_sc_mcu7t5v0__tieh
+        1        -   teria_logo
+
+   Area for cell type \teria_logo is unknown!
+
+   Chip area for module '\tt_um_teslajedi_teria_art': 4579.187200
+     of which used for sequential elements: 1718.841600 (37.54%)
+
