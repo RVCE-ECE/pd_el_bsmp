@@ -1,8 +1,8 @@
 # Tiny Tapeout project information (Wokwi project)
-project:
-  wokwi_id:     482310384614749185       # Set this to the ID of your Wokwi project (the number from the project's URL)
+project: 
+  wokwi_id:      482310384614749185      # Set this to the ID of your Wokwi project (the number from the project's URL)
   title:        "DTS7"      # Project title
-  author:       "Adrik Robles y Daniel Ortiz."      # Your name
+  author:       "Adrik Robles Daniel Ortiz."      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Alarma inteligente con detección de apertura y retardo programable."      # One line description of what your project does
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc

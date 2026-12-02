@@ -13,7 +13,7 @@ The circuit detects when a door remains open and starts counting the elapsed tim
 
 ## How to test
 
-The desired delay is selected using a 4-position DIP switch (10, 30, 60, or 120 seconds). Once configured, the system operates automatically upon detecting that the door has been opened.
+The desired delay is selected using a 4-position DIP switch (10, 30, 60, or 120 seconds). Once configured, the system operates automatically upon detecting that the door has been opened
 
 ## External hardware
 
