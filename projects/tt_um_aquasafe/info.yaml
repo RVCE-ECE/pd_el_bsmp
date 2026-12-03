@@ -1,0 +1,49 @@
+# Tiny Tapeout project information
+project:
+  title:        "aquasafe"
+  author:       "Esteban Javier Medina Arias"
+  discord:      ""
+  description:  "Controlador digital de nivel de agua con FSM de 3 estados y deteccion de sensores incoherentes"
+  language:     "Verilog"
+  clock_hz:     50000000
+
+  tiles: "1x1"
+
+  top_module:  "tt_um_aquasafe"
+
+  source_files:
+    - "project.v"
+
+pinout:
+  # Inputs
+  ui[0]: "low_level"
+  ui[1]: "high_level"
+  ui[2]: "source_ok"
+  ui[3]: ""
+  ui[4]: ""
+  ui[5]: ""
+  ui[6]: ""
+  ui[7]: ""
+
+  # Outputs
+  uo[0]: "pump"
+  uo[1]: "alarm"
+  uo[2]: "filling"
+  uo[3]: "blocked"
+  uo[4]: ""
+  uo[5]: ""
+  uo[6]: ""
+  uo[7]: ""
+
+  # Bidirectional pins
+  uio[0]: ""
+  uio[1]: ""
+  uio[2]: ""
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+# Do not change!
+yaml_version: 6

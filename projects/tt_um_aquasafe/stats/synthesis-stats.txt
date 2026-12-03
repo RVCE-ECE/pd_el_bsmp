@@ -1,0 +1,31 @@
+109. Printing statistics.
+
+=== tt_um_aquasafe ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+       35        - wires
+       70        - wire bits
+       20        - public wires
+       55        - public wire bits
+        8        - ports
+       43        - port bits
+       51 1.15E+03 cells
+        1   21.952   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        1   17.562   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        1   19.757   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        4   52.685   gf180mcu_fd_sc_mcu7t5v0__buf_1
+        5   43.904   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+        8  597.094   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+        1   79.027   gf180mcu_fd_sc_mcu7t5v0__dffsnq_1
+        1   10.976   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+        6   79.027   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+        1   21.952   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+        1   17.562   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        1   17.562   gf180mcu_fd_sc_mcu7t5v0__or2_1
+       20  175.616   gf180mcu_fd_sc_mcu7t5v0__tiel
+
+   Chip area for module '\tt_um_aquasafe': 1154.675200
+     of which used for sequential elements: 676.121600 (58.56%)
+
