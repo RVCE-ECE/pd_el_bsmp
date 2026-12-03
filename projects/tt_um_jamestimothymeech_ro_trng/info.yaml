@@ -1,0 +1,57 @@
+# Tiny Tapeout project information
+project:
+  title:        "Ring-oscillator TRNG"      # Project title
+  author:       "James T. Meech"      # Your name
+  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "True random bits from three ring oscillators, shaped into binomial, triangular or geometric numbers"      # One line description of what your project does
+  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     10000000       # Clock frequency in Hz (or 0 if not applicable)
+
+  # A micro tile is 151.2x66.64 um. Four of them fit inside a 1x1 container project.
+  tiles: "micro"
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_jamestimothymeech_ro_trng"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "project.v"
+    - "ring_osc.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "RUN"
+  ui[1]: "MODE[0]"
+  ui[2]: "MODE[1]"
+  ui[3]: "SRC[0]"
+  ui[4]: "SRC[1]"
+  ui[5]: "SHAPE[0]"
+  ui[6]: "SHAPE[1]"
+  ui[7]: ""
+
+  # Outputs
+  uo[0]: "bit[0] / shaped[0] / ring/2"
+  uo[1]: "bit[1] / shaped[1] / ring/4"
+  uo[2]: "bit[2] / shaped[2] / ring/8"
+  uo[3]: "bit[3] / shaped[3] / ring/16"
+  uo[4]: "bit[4] / shaped[4] / ring/32"
+  uo[5]: "bit[5] / 0 / newest bit"
+  uo[6]: "bit[6] / 0 / 0"
+  uo[7]: "bit[7] / 0 / 0"
+
+  # Bidirectional pins
+  uio[0]: ""
+  uio[1]: ""
+  uio[2]: ""
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+# Do not change!
+yaml_version: 6
