@@ -1,0 +1,48 @@
+project:
+  title: "Precision-Adaptive SIMD MAC"
+  author: "Yahya Alasmar"
+  discord: ""
+  description: "Reconfigurable signed INT8/INT4/INT2 multiply-accumulate unit with adaptive precision selection and saturated accumulation"
+  language: "Verilog"
+  clock_hz: 10000000
+
+  tiles: "1x1"
+
+  top_module: "tt_um_ccen621"
+
+  source_files:
+    - "project.v"
+    - "simd_mac_core.v"
+    - "simd_products.v"
+    - "mac_accumulator.v"
+    - "precision_controller.v"
+
+pinout:
+  ui[0]: "packet_start"
+  ui[1]: "packet_last"
+  ui[2]: "packet_valid"
+  ui[3]: "mode_0"
+  ui[4]: "mode_1"
+  ui[5]: "opcode_0"
+  ui[6]: "opcode_1"
+  ui[7]: "opcode_2"
+
+  uo[0]: "ready"
+  uo[1]: "busy"
+  uo[2]: "mac_done"
+  uo[3]: "error"
+  uo[4]: "read_valid"
+  uo[5]: "overflow"
+  uo[6]: "mode_used_0"
+  uo[7]: "mode_used_1"
+
+  uio[0]: "data_0"
+  uio[1]: "data_1"
+  uio[2]: "data_2"
+  uio[3]: "data_3"
+  uio[4]: "data_4"
+  uio[5]: "data_5"
+  uio[6]: "data_6"
+  uio[7]: "data_7"
+
+yaml_version: 6
