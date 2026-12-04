@@ -1,0 +1,50 @@
+# Tiny Tapeout project information
+project:
+  title:        "tt_um_UART8250"
+  author:       "JBrandonMJ"
+  discord:      ""
+  description:  "UART 8250 RTL No FIFO"
+  language:     "Verilog"
+  clock_hz:     50000000
+
+  tiles: "1x1"
+
+  top_module: "tt_um_UART8250"
+
+  source_files:
+    - "project.v"
+
+# Pinout
+pinout:
+  # Inputs
+  ui[0]: "WR_DATA0"
+  ui[1]: "WR_DATA1"
+  ui[2]: "WR_DATA2"
+  ui[3]: "WR_DATA3"
+  ui[4]: "WR_DATA4"
+  ui[5]: "WR_DATA5"
+  ui[6]: "WR_DATA6"
+  ui[7]: "WR_DATA7"
+
+  # Outputs
+  uo[0]: "RD_DATA0"
+  uo[1]: "RD_DATA1"
+  uo[2]: "RD_DATA2"
+  uo[3]: "RD_DATA3"
+  uo[4]: "RD_DATA4"
+  uo[5]: "RD_DATA5"
+  uo[6]: "RD_DATA6"
+  uo[7]: "RD_DATA7"
+
+  # Bidirectional pins
+  uio[0]: "ADDR0"
+  uio[1]: "ADDR1"
+  uio[2]: "ADDR2"
+  uio[3]: "RD"
+  uio[4]: "WR"
+  uio[5]: "RX"
+  uio[6]: "TX"
+  uio[7]: "IRQ"
+
+# Do not change!
+yaml_version: 6
