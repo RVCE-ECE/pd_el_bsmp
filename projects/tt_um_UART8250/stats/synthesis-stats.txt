@@ -1,0 +1,52 @@
+154. Printing statistics.
+
+=== tt_um_UART8250 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      832        - wires
+      867        - wire bits
+      189        - public wires
+      224        - public wire bits
+        8        - ports
+       43        - port bits
+      848 2.54E+04 cells
+       23  403.917   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       25    548.8   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       15  362.208   gf180mcu_fd_sc_mcu7t5v0__and4_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       40  702.464   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       13  313.914   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        8  245.862   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       22   434.65   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        2   26.342   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       63   553.19   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      168 1.25E+04   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+        8  632.218   gf180mcu_fd_sc_mcu7t5v0__dffsnq_1
+       68 2.24E+03   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       79  867.104   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       27  414.893   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        5   98.784   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+       64  842.957   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       15  263.424   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       13  285.376   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       18  395.136   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       50   878.08   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        2   65.856   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+       10   219.52   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        6  144.883   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        1   26.342   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       17  298.547   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        3   79.027   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        2   17.562   gf180mcu_fd_sc_mcu7t5v0__tieh
+       36  316.109   gf180mcu_fd_sc_mcu7t5v0__tiel
+        9  256.838   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       23  605.875   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        1    50.49   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_UART8250': 25400.659200
+     of which used for sequential elements: 13171.200000 (51.85%)
+
